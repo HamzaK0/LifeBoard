@@ -1,0 +1,3 @@
+/.lifeboard-test/
+.env
+*.local.php
